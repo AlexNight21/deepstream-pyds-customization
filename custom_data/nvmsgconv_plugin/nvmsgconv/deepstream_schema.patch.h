@@ -1,0 +1,1 @@
+gchar* generate_event_message_custom(void* privData, NvDsEventMsgMeta* meta);
